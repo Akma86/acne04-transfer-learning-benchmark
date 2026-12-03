@@ -64,8 +64,7 @@ outputs/figures/*
 # ==============================================================================
 docs/*
 !docs/.gitkeep
-!docs/Tugas/
-!docs/Tugas/*.docx
+docs/Tugas/
 !docs/references/
 docs/references/*
 !docs/references/.gitkeep
